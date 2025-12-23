@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PayBae - Pay Before Anyone Else</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-block">
+        <span class="logo-text">PayBae</span>
+        <span class="logo-tagline">Pay Before Anyone Else</span>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+<section class="hero">
+  <div class="hero-container">
+
+    <div class="hero-text">
+      <h1>Simple & Secure <span>Payments</span></h1>
+      <p>
+        Send money, pay bills, and manage your finances with PayBae.
+        The easiest way to handle payments for students and everyone.
+      </p>
+      <button class="btn">Get Started Free</button>
+    </div>
+</section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">Why Choose PayBae?</h2>
+
+        <div class="grid features-grid">
+          <article class="feature-card">
+            <div class="feature-emoji">⚡</div>
+            <h3>Instant Payments</h3>
+            <p>Send and receive money instantly with just a tap. No waiting, no delays.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-emoji">🔒</div>
+            <h3>Bank-Level Security</h3>
+            <p>Your money and data are protected with advanced encryption and security.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-emoji">📱</div>
+            <h3>UPI Integration</h3>
+            <p>Pay using UPI, cards, or bank transfers. All your payment methods in one place.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-emoji">💰</div>
+            <h3>Split Bills</h3>
+            <p>Splitting bills with friends? PayBae makes it super easy and fair for everyone.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section section-grey">
+      <div class="container">
+        <h2 class="section-title">How PayBae Works</h2>
+
+        <div class="grid steps-grid">
+          <article class="step">
+            <div class="step-number">1</div>
+            <h3>Sign Up</h3>
+            <p>Create your free PayBae account in just a few minutes. No paperwork needed.</p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">2</div>
+            <h3>Link Your Account</h3>
+            <p>Connect your bank account or add money using UPI, cards, or net banking.</p>
+          </article>
+
+          <article class="step">
+            <div class="step-number">3</div>
+            <h3>Start Paying</h3>
+            <p>Send money, pay bills, shop online, or split expenses with friends instantly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2 class="section-title">Simple Pricing for Everyone</h2>
+
+        <div class="grid pricing-grid">
+          <article class="price-card">
+            <h3>Basic</h3>
+            <p class="price">&#8377;0</p>
+            <p class="price-sub">Free Forever</p>
+            <ul>
+              <li>Unlimited Payments</li>
+              <li>UPI Integration</li>
+              <li>Basic Security</li>
+              <li>Email Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Start Free</a>
+          </article>
+
+          <article class="price-card price-card-highlight">
+            <h3>Student</h3>
+            <p class="price">&#8377;49</p>
+            <p class="price-sub">per month</p>
+            <ul>
+              <li>Everything in Basic</li>
+              <li>Split Bills Feature</li>
+              <li>Priority Support</li>
+              <li>Zero Transaction Fees</li>
+              <li>Student Offers</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Get Student Plan</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Premium</h3>
+            <p class="price">&#8377;99</p>
+            <p class="price-sub">per month</p>
+            <ul>
+              <li>Everything in Student</li>
+              <li>Investment Features</li>
+              <li>Cashback Rewards</li>
+              <li>24/7 Phone Support</li>
+              <li>Premium Insurance</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Go Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section section-grey">
+      <div class="container">
+        <h2 class="section-title">What Our Users Say</h2>
+
+        <div class="grid testimonials-grid">
+          <article class="testimonial-card">
+            <p class="quote">
+              "PayBae made splitting bills with my roommates so much easier!
+               No more awkward money conversations."
+            </p>
+            <p class="author">Priya Sharma</p>
+            <p class="role">College Student, Delhi</p>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="quote">
+              "Super simple interface and instant transfers. I use it for all my online payments now."
+            </p>
+            <p class="author">Rahul Kumar</p>
+            <p class="role">Freelancer, Bangalore</p>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="quote">
+              "The student plan is perfect for my budget. Love the zero transaction fees!"
+            </p>
+            <p class="author">Anjali Patel</p>
+            <p class="role">Graduate Student, Mumbai</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input id="name" type="text" required placeholder="Enter your name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input id="email" type="email" required placeholder="your.email@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="4" required placeholder="Tell us what you're interested in..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-column">
+        <h3>PayBae</h3>
+        <p class="footer-tagline">Pay Before Anyone Else</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Refund Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2025 PayBae. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
